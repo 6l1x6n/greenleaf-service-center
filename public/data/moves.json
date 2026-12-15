@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T18:47:21+03:00",
+  "updated": "2026-12-15T22:51:26+03:00",
   "moves": [
     {
       "number": "3897836",
@@ -9,8 +9,8 @@
       "sum": 0.0,
       "source": "Алматы поставщик",
       "recipient": "S240534",
-      "status": "Новый",
-      "statusCode": 0,
+      "status": "Отправлен",
+      "statusCode": 4,
       "items": [
         {
           "sku": "NWA087",
@@ -43,8 +43,8 @@
       "sum": 0.0,
       "source": "Астана поставщик \"новый\"",
       "recipient": "S240534",
-      "status": "Новый",
-      "statusCode": 0,
+      "status": "Отправлен",
+      "statusCode": 4,
       "items": [
         {
           "sku": "NWA050",
@@ -102,8 +102,8 @@
       "sum": 0.0,
       "source": "Астана поставщик",
       "recipient": "S240534",
-      "status": "Новый",
-      "statusCode": 0,
+      "status": "Отправлен",
+      "statusCode": 4,
       "items": [
         {
           "sku": "SXA003",
@@ -205,19 +205,6 @@
       "date": "2026-11-04",
       "sum": 0.0,
       "source": "Алматы поставщик",
-      "recipient": "S240534",
-      "status": "Принят СЦ",
-      "statusCode": 7,
-      "items": [],
-      "itemsParsed": false
-    },
-    {
-      "number": "3702368",
-      "who": "s240534",
-      "time": "2026-10-31 12:11:45",
-      "date": "2026-10-31",
-      "sum": 0.0,
-      "source": "Астана поставщик \"новый\"",
       "recipient": "S240534",
       "status": "Принят СЦ",
       "statusCode": 7,
