@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T22:52:28+03:00",
+  "updated": "2026-12-16T14:06:37+03:00",
   "products": [
     {
       "id": "NWA110",
@@ -1808,13 +1808,13 @@
       "category": "Женская и детская гигиена",
       "price": 1000,
       "partner_price": 500,
-      "quantity": 285,
+      "quantity": 280,
       "image": "assets/images/products/DAD178.jpg",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 285
+        "s240534": 280
       },
       "description": "",
       "pv": 0.1
@@ -1826,13 +1826,13 @@
       "category": "Женская и детская гигиена",
       "price": 1000,
       "partner_price": 500,
-      "quantity": 221,
+      "quantity": 216,
       "image": "assets/images/products/DAD179.jpg",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 221
+        "s240534": 216
       },
       "description": "",
       "pv": 0.1
@@ -1862,13 +1862,13 @@
       "category": "Уход за телом и косметика",
       "price": 2000,
       "partner_price": 1000,
-      "quantity": 268,
+      "quantity": 265,
       "image": "assets/images/products/SAA069.jpg",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 268
+        "s240534": 265
       },
       "description": "",
       "pv": 0.2
@@ -2438,13 +2438,13 @@
       "category": "Бытовая химия",
       "price": 5800,
       "partner_price": 2900,
-      "quantity": 25,
+      "quantity": 24,
       "image": "assets/images/products/ASA139.jpg",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 25
+        "s240534": 24
       },
       "description": "",
       "pv": 0.5
@@ -2600,13 +2600,13 @@
       "category": "Уход за телом и косметика",
       "price": 1200,
       "partner_price": 600,
-      "quantity": 202,
+      "quantity": 199,
       "image": "assets/images/products/CBF015.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 202
+        "s240534": 199
       },
       "description": "",
       "pv": 0.2
@@ -3014,13 +3014,13 @@
       "category": "Уход за телом и косметика",
       "price": 4200,
       "partner_price": 2100,
-      "quantity": 185,
+      "quantity": 184,
       "image": "assets/images/products/ASB044.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 185
+        "s240534": 184
       },
       "description": "",
       "pv": 0.7
@@ -3916,13 +3916,13 @@
       "category": "Уход за телом и косметика",
       "price": 11600,
       "partner_price": 5800,
-      "quantity": 201,
+      "quantity": 199,
       "image": "assets/images/products/CIA064.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 201
+        "s240534": 199
       },
       "description": "",
       "pv": 5.0
@@ -4564,13 +4564,13 @@
       "category": "Уход за телом и косметика",
       "price": 13200,
       "partner_price": 6600,
-      "quantity": 2,
+      "quantity": 74,
       "image": "assets/images/products/XNA044.png",
-      "status": "low",
+      "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 2
+        "s240534": 74
       },
       "description": "",
       "pv": 4.0
@@ -6221,13 +6221,13 @@
       "category": "Зубная гигиена",
       "price": 3000,
       "partner_price": 1500,
-      "quantity": 375,
+      "quantity": 372,
       "image": "assets/images/products/CCA016.jpg",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 375
+        "s240534": 372
       },
       "description": "",
       "pv": 1.0
@@ -68252,14 +68252,14 @@
       "category": "Бытовая химия",
       "price": 7800,
       "partner_price": 3900,
-      "quantity": 4,
+      "quantity": 40,
       "image": "assets/images/products/XNA074.jpg",
-      "status": "low",
+      "status": "in_stock",
       "eta": null,
       "incoming": null,
       "description": "",
       "stock": {
-        "s240534": 4
+        "s240534": 40
       },
       "hidden": false,
       "image_src": "/data/files/goods/685565/2606251145MQf55zOhmJ.jpg",
