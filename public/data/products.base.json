@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T09:09:38+03:00",
+  "updated": "2026-12-20T16:03:05+03:00",
   "products": [
     {
       "id": "NWA110",
@@ -260,13 +260,13 @@
       "category": "Зубная гигиена",
       "price": 1000,
       "partner_price": 500,
-      "quantity": 1,
+      "quantity": 385,
       "image": "assets/images/products/KLA007.jpg",
-      "status": "low",
+      "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 1
+        "s240534": 385
       },
       "description": "",
       "pv": 0.1
@@ -386,13 +386,13 @@
       "category": "Бытовая химия",
       "price": 3600,
       "partner_price": 1800,
-      "quantity": 65,
+      "quantity": 66,
       "image": "assets/images/products/ASF063.jpg",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 65
+        "s240534": 66
       },
       "description": "",
       "pv": 0.5
@@ -458,13 +458,13 @@
       "category": "Зубная гигиена",
       "price": 2400,
       "partner_price": 1200,
-      "quantity": 200,
+      "quantity": 199,
       "image": "assets/images/products/CCA033.jpg",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 200
+        "s240534": 199
       },
       "description": "",
       "pv": 0.5
@@ -638,13 +638,13 @@
       "category": "Зубная гигиена",
       "price": 1600,
       "partner_price": 800,
-      "quantity": 208,
+      "quantity": 206,
       "image": "assets/images/products/EAA022.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 208
+        "s240534": 206
       },
       "description": "",
       "pv": 0.2
@@ -656,13 +656,13 @@
       "category": "Бытовая химия",
       "price": 5400,
       "partner_price": 2700,
-      "quantity": 14,
+      "quantity": 13,
       "image": "assets/images/products/EBB016.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 14
+        "s240534": 13
       },
       "description": "",
       "pv": 0.5
@@ -674,13 +674,13 @@
       "category": "Бытовая химия",
       "price": 4200,
       "partner_price": 2100,
-      "quantity": 84,
+      "quantity": 83,
       "image": "assets/images/products/CBD003.jpg",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 84
+        "s240534": 83
       },
       "description": "",
       "pv": 0.2
@@ -782,13 +782,13 @@
       "category": "Уход за телом и косметика",
       "price": 4400,
       "partner_price": 2200,
-      "quantity": 168,
+      "quantity": 167,
       "image": "assets/images/products/KLA087.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 168
+        "s240534": 167
       },
       "description": "",
       "pv": 0.5
@@ -872,13 +872,13 @@
       "category": "Женская и детская гигиена",
       "price": 2200,
       "partner_price": 1100,
-      "quantity": 29,
+      "quantity": 28,
       "image": "assets/images/products/DAD003.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 29
+        "s240534": 28
       },
       "description": "",
       "pv": 0.5
@@ -998,13 +998,13 @@
       "category": "Женская и детская гигиена",
       "price": 2200,
       "partner_price": 1100,
-      "quantity": 335,
+      "quantity": 334,
       "image": "assets/images/products/DAD004.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 335
+        "s240534": 334
       },
       "description": "",
       "pv": 0.5
@@ -1070,13 +1070,13 @@
       "category": "Уход за телом и косметика",
       "price": 4600,
       "partner_price": 2300,
-      "quantity": 115,
+      "quantity": 114,
       "image": "assets/images/products/CAA038.jpg",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 115
+        "s240534": 114
       },
       "description": "",
       "pv": 0.5
@@ -1448,13 +1448,13 @@
       "category": "Бытовая химия",
       "price": 3000,
       "partner_price": 1500,
-      "quantity": 68,
+      "quantity": 67,
       "image": "assets/images/products/KLA109.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 68
+        "s240534": 67
       },
       "description": "",
       "pv": 0.2
@@ -1772,13 +1772,13 @@
       "category": "Напитки и БАДы",
       "price": 5400,
       "partner_price": 2700,
-      "quantity": 46,
+      "quantity": 47,
       "image": "assets/images/products/NWA051.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 46
+        "s240534": 47
       },
       "description": "",
       "pv": 0.2
@@ -1862,13 +1862,13 @@
       "category": "Уход за телом и косметика",
       "price": 2000,
       "partner_price": 1000,
-      "quantity": 242,
+      "quantity": 239,
       "image": "assets/images/products/SAA069.jpg",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 242
+        "s240534": 239
       },
       "description": "",
       "pv": 0.2
@@ -2042,13 +2042,13 @@
       "category": "Бытовая химия",
       "price": 2000,
       "partner_price": 1000,
-      "quantity": 10,
+      "quantity": 130,
       "image": "assets/images/products/ASA056.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 10
+        "s240534": 130
       },
       "description": "",
       "pv": 0.2
@@ -2456,13 +2456,13 @@
       "category": "Бытовая химия",
       "price": 4000,
       "partner_price": 2000,
-      "quantity": 265,
+      "quantity": 261,
       "image": "assets/images/products/KLA021.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 265
+        "s240534": 261
       },
       "description": "",
       "pv": 0.5
@@ -2546,13 +2546,13 @@
       "category": "Уход за телом и косметика",
       "price": 3200,
       "partner_price": 1600,
-      "quantity": 67,
+      "quantity": 66,
       "image": "assets/images/products/DAA110.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 67
+        "s240534": 66
       },
       "description": "",
       "pv": 0.2
@@ -2600,13 +2600,13 @@
       "category": "Уход за телом и косметика",
       "price": 1200,
       "partner_price": 600,
-      "quantity": 152,
+      "quantity": 150,
       "image": "assets/images/products/CBF015.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 152
+        "s240534": 150
       },
       "description": "",
       "pv": 0.2
@@ -2852,13 +2852,13 @@
       "category": "Зубная гигиена",
       "price": 2400,
       "partner_price": 1200,
-      "quantity": 226,
+      "quantity": 224,
       "image": "assets/images/products/DAA062.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 226
+        "s240534": 224
       },
       "description": "",
       "pv": 0.5
@@ -2870,13 +2870,13 @@
       "category": "Напитки и БАДы",
       "price": 2800,
       "partner_price": 1400,
-      "quantity": 143,
+      "quantity": 142,
       "image": "assets/images/products/CBE034.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 143
+        "s240534": 142
       },
       "description": "",
       "pv": 0.5
@@ -2942,13 +2942,13 @@
       "category": "Бытовая химия",
       "price": 7000,
       "partner_price": 3500,
-      "quantity": 62,
+      "quantity": 60,
       "image": "assets/images/products/ASF054.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 62
+        "s240534": 60
       },
       "description": "",
       "pv": 1.0
@@ -3104,13 +3104,13 @@
       "category": "Зубная гигиена",
       "price": 2600,
       "partner_price": 1300,
-      "quantity": 18,
+      "quantity": 19,
       "image": "assets/images/products/CCC038.jpg",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 18
+        "s240534": 19
       },
       "description": "",
       "pv": 1.0
@@ -3320,13 +3320,13 @@
       "category": "Уход за телом и косметика",
       "price": 4000,
       "partner_price": 2000,
-      "quantity": 32,
+      "quantity": 31,
       "image": "assets/images/products/LGN008.jpg",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 32
+        "s240534": 31
       },
       "description": "",
       "pv": 1.5
@@ -3608,13 +3608,13 @@
       "category": "Напитки и БАДы",
       "price": 3400,
       "partner_price": 1700,
-      "quantity": 27,
+      "quantity": 29,
       "image": "assets/images/products/NWA062.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 27
+        "s240534": 29
       },
       "description": "",
       "pv": 1.5
@@ -3626,13 +3626,13 @@
       "category": "Напитки и БАДы",
       "price": 4600,
       "partner_price": 2300,
-      "quantity": 39,
+      "quantity": 129,
       "image": "assets/images/products/NWA048.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 39
+        "s240534": 129
       },
       "description": "",
       "pv": 1.0
@@ -3861,13 +3861,13 @@
       "category": "Напитки и БАДы",
       "price": 5400,
       "partner_price": 2700,
-      "quantity": 436,
+      "quantity": 437,
       "image": "assets/images/products/NWA050.jpg",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 436
+        "s240534": 437
       },
       "description": "",
       "pv": 1.5
@@ -4186,13 +4186,13 @@
       "category": "Уход за телом и косметика",
       "price": 5400,
       "partner_price": 2700,
-      "quantity": 80,
+      "quantity": 79,
       "image": "assets/images/products/ASA115.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 80
+        "s240534": 79
       },
       "description": "",
       "pv": 0.2
@@ -4474,13 +4474,13 @@
       "category": "Уход за телом и косметика",
       "price": 4600,
       "partner_price": 2300,
-      "quantity": 57,
+      "quantity": 56,
       "image": "assets/images/products/CBF016.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 57
+        "s240534": 56
       },
       "description": "",
       "pv": 2.0
@@ -4546,13 +4546,13 @@
       "category": "Уход за телом и косметика",
       "price": 4600,
       "partner_price": 2300,
-      "quantity": 94,
+      "quantity": 93,
       "image": "assets/images/products/XNA081.jpg",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 94
+        "s240534": 93
       },
       "description": "",
       "pv": 2.0
@@ -5230,13 +5230,13 @@
       "category": "Бытовая химия",
       "price": 3200,
       "partner_price": 1600,
-      "quantity": 526,
+      "quantity": 527,
       "image": "assets/images/products/MSA001.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 526
+        "s240534": 527
       },
       "description": "",
       "pv": 1.0
@@ -5248,13 +5248,13 @@
       "category": "Бытовая химия",
       "price": 3400,
       "partner_price": 1700,
-      "quantity": 93,
+      "quantity": 94,
       "image": "assets/images/products/KLA050.jpeg",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 93
+        "s240534": 94
       },
       "description": "",
       "pv": 1.5
@@ -5285,13 +5285,13 @@
       "category": "Бытовая химия",
       "price": 2600,
       "partner_price": 1300,
-      "quantity": 69,
+      "quantity": 67,
       "image": "assets/images/products/KLA265.jpg",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 69
+        "s240534": 67
       },
       "description": "",
       "pv": 0.5
@@ -5393,13 +5393,13 @@
       "category": "Бытовая химия",
       "price": 4600,
       "partner_price": 2300,
-      "quantity": 108,
+      "quantity": 102,
       "image": "assets/images/products/ASA112.jpeg",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 108
+        "s240534": 102
       },
       "description": "",
       "pv": 1.0
@@ -5411,13 +5411,13 @@
       "category": "Бытовая химия",
       "price": 3400,
       "partner_price": 1700,
-      "quantity": 191,
+      "quantity": 188,
       "image": "assets/images/products/ASA088.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 191
+        "s240534": 188
       },
       "description": "",
       "pv": 1.0
@@ -5609,13 +5609,13 @@
       "category": "Бытовая химия",
       "price": 1200,
       "partner_price": 600,
-      "quantity": 123,
+      "quantity": 124,
       "image": "assets/images/products/KLA024.jpg",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 123
+        "s240534": 124
       },
       "description": "",
       "pv": 0.1
@@ -6221,13 +6221,13 @@
       "category": "Зубная гигиена",
       "price": 3000,
       "partner_price": 1500,
-      "quantity": 312,
+      "quantity": 305,
       "image": "assets/images/products/CCA016.jpg",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 312
+        "s240534": 305
       },
       "description": "",
       "pv": 1.0
@@ -23026,14 +23026,14 @@
       "category": "Напитки и БАДы",
       "price": 0,
       "partner_price": 0,
-      "quantity": 130,
+      "quantity": 131,
       "image": "assets/images/products/NAZ500.jpg",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "description": "",
       "stock": {
-        "s240534": 130
+        "s240534": 131
       },
       "hidden": false,
       "pv": 5.0,
@@ -26664,15 +26664,17 @@
       "category": "Бытовая химия",
       "price": 0,
       "partner_price": 0,
-      "quantity": 0,
+      "quantity": 400,
       "image": "assets/images/products/KAC293.png",
-      "status": "out",
+      "status": "in_stock",
       "eta": null,
       "incoming": null,
       "description": "",
-      "stock": {},
+      "stock": {
+        "s240534": 400
+      },
       "hidden": true,
-      "pv": 0.0,
+      "pv": 0.2,
       "pack": 80
     },
     {
@@ -34209,15 +34211,17 @@
       "category": "Напитки и БАДы",
       "price": 0,
       "partner_price": 0,
-      "quantity": 0,
+      "quantity": 96,
       "image": "assets/images/products/NWA046.jpg",
-      "status": "out",
+      "status": "in_stock",
       "eta": null,
       "incoming": null,
       "description": "",
-      "stock": {},
+      "stock": {
+        "s240534": 96
+      },
       "hidden": false,
-      "pv": 0.0,
+      "pv": 2.0,
       "pack": 48
     },
     {
@@ -76219,15 +76223,17 @@
       "category": "Напитки и БАДы",
       "price": 0,
       "partner_price": 0,
-      "quantity": 0,
+      "quantity": 150,
       "image": "assets/images/products/NWA108.png",
-      "status": "out",
+      "status": "in_stock",
       "eta": null,
       "incoming": null,
       "description": "",
-      "stock": {},
+      "stock": {
+        "s240534": 150
+      },
       "hidden": true,
-      "pv": 0.0,
+      "pv": 0.5,
       "pack": 30
     },
     {
@@ -96245,14 +96251,16 @@
       "category": "Напитки и БАДы",
       "price": 0,
       "partner_price": 0,
-      "pv": 0,
-      "quantity": 0,
+      "pv": 2.0,
+      "quantity": 90,
       "image": "assets/images/products/NWA049.png",
-      "status": "out",
+      "status": "in_stock",
       "eta": null,
       "incoming": null,
       "description": "",
-      "stock": {},
+      "stock": {
+        "s240534": 90
+      },
       "hidden": true,
       "pack": 18
     },
@@ -96467,14 +96475,14 @@
       "price": 3400,
       "partner_price": 1700,
       "pv": 0.2,
-      "quantity": 247,
+      "quantity": 248,
       "image": "assets/images/products/KLA129.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "description": "",
       "stock": {
-        "s240534": 247
+        "s240534": 248
       },
       "hidden": false,
       "image_src": "/data/files/goods/2/2605071226JldCM9jPUz.png"
@@ -98665,14 +98673,14 @@
       "price": 0,
       "partner_price": 0,
       "pv": 0.2,
-      "quantity": 117,
+      "quantity": 116,
       "image": "assets/images/products/LYA130.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "description": "",
       "stock": {
-        "s240534": 117
+        "s240534": 116
       },
       "hidden": false,
       "pack": 72
@@ -98759,14 +98767,14 @@
       "price": 0,
       "partner_price": 0,
       "pv": 0.5,
-      "quantity": 98,
+      "quantity": 97,
       "image": "assets/images/products/ASA185.png",
       "status": "in_stock",
       "eta": null,
       "incoming": null,
       "description": "",
       "stock": {
-        "s240534": 98
+        "s240534": 97
       },
       "hidden": false
     },
@@ -102052,14 +102060,16 @@
       "category": "Бытовая химия",
       "price": 0,
       "partner_price": 0,
-      "pv": 0,
-      "quantity": 0,
+      "pv": 0.5,
+      "quantity": 80,
       "image": "assets/images/products/KLA166.jpg",
-      "status": "out",
+      "status": "in_stock",
       "eta": null,
       "incoming": null,
       "description": "",
-      "stock": {},
+      "stock": {
+        "s240534": 80
+      },
       "hidden": false,
       "pack": 16
     },
@@ -102070,14 +102080,16 @@
       "category": "Бытовая химия",
       "price": 0,
       "partner_price": 0,
-      "pv": 0,
-      "quantity": 0,
+      "pv": 0.5,
+      "quantity": 80,
       "image": "assets/images/products/KLA167.png",
-      "status": "out",
+      "status": "in_stock",
       "eta": null,
       "incoming": null,
       "description": "",
-      "stock": {},
+      "stock": {
+        "s240534": 80
+      },
       "hidden": false,
       "pack": 16
     },
@@ -102458,14 +102470,16 @@
       "category": "Уход за телом и косметика",
       "price": 0,
       "partner_price": 0,
-      "pv": 0,
-      "quantity": 0,
+      "pv": 0.5,
+      "quantity": 100,
       "image": "assets/images/products/YBA063.png",
-      "status": "out",
+      "status": "in_stock",
       "eta": null,
       "incoming": null,
       "description": "",
-      "stock": {},
+      "stock": {
+        "s240534": 100
+      },
       "hidden": false,
       "pack": 20
     },
