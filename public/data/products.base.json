@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T18:24:00+03:00",
+  "updated": "2026-12-31T10:26:27+03:00",
   "products": [
     {
       "id": "NWA110",
@@ -2294,13 +2294,13 @@
       "category": "Бытовая химия",
       "price": 3000,
       "partner_price": 1500,
-      "quantity": 0,
+      "quantity": 42,
       "image": "assets/images/products/ASF026.jpg",
-      "status": "out",
+      "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 0
+        "s240534": 42
       },
       "description": "",
       "pv": 0.5
@@ -2312,13 +2312,13 @@
       "category": "Бытовая химия",
       "price": 2600,
       "partner_price": 1300,
-      "quantity": 0,
+      "quantity": 4,
       "image": "assets/images/products/DAC047.png",
-      "status": "out",
+      "status": "low",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 0
+        "s240534": 4
       },
       "description": "",
       "pv": 0.2
@@ -2330,13 +2330,13 @@
       "category": "Бытовая химия",
       "price": 2400,
       "partner_price": 1200,
-      "quantity": 0,
+      "quantity": 161,
       "image": "assets/images/products/DAC010.jpg",
-      "status": "out",
+      "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 0
+        "s240534": 161
       },
       "description": "",
       "pv": 0.5
@@ -2402,13 +2402,13 @@
       "category": "Бытовая химия",
       "price": 2200,
       "partner_price": 1100,
-      "quantity": 0,
+      "quantity": 248,
       "image": "assets/images/products/ASA138.jpeg",
-      "status": "out",
+      "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 0
+        "s240534": 248
       },
       "description": "",
       "pv": 0.2
@@ -2438,13 +2438,13 @@
       "category": "Бытовая химия",
       "price": 5800,
       "partner_price": 2900,
-      "quantity": 0,
+      "quantity": 36,
       "image": "assets/images/products/ASA139.jpg",
-      "status": "out",
+      "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 0
+        "s240534": 36
       },
       "description": "",
       "pv": 0.5
@@ -2456,13 +2456,13 @@
       "category": "Бытовая химия",
       "price": 4000,
       "partner_price": 2000,
-      "quantity": 0,
+      "quantity": 178,
       "image": "assets/images/products/KLA021.png",
-      "status": "out",
+      "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 0
+        "s240534": 178
       },
       "description": "",
       "pv": 0.5
@@ -2474,13 +2474,13 @@
       "category": "Напитки и БАДы",
       "price": 4600,
       "partner_price": 2300,
-      "quantity": 0,
+      "quantity": 39,
       "image": "assets/images/products/NAG021.png",
-      "status": "out",
+      "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 0
+        "s240534": 39
       },
       "description": "",
       "pv": 0.2
@@ -2492,13 +2492,13 @@
       "category": "Напитки и БАДы",
       "price": 4600,
       "partner_price": 2300,
-      "quantity": 0,
+      "quantity": 24,
       "image": "assets/images/products/NAG020.jpg",
-      "status": "out",
+      "status": "in_stock",
       "eta": null,
       "incoming": null,
       "stock": {
-        "s240534": 0
+        "s240534": 24
       },
       "description": "",
       "pv": 0.2
@@ -103702,6 +103702,24 @@
       "stock": {},
       "hidden": false,
       "pack": 80
+    },
+    {
+      "id": "NWA164",
+      "sku": "NWA164",
+      "name": "Nilrich NAD+Освежающие и осветляющие капсулы",
+      "category": "Напитки и БАДы",
+      "price": 0,
+      "partner_price": 0,
+      "pv": 0,
+      "quantity": 0,
+      "image": "assets/images/products/placeholder.svg",
+      "status": "out",
+      "eta": null,
+      "incoming": null,
+      "description": "",
+      "stock": {},
+      "hidden": false,
+      "pack": 50
     }
   ]
 }
